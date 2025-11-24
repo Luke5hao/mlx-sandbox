@@ -1,10 +1,9 @@
 Testing MLX-LM for RAG
 
-RAG pipeline in progress
-
 ## Getting started
 
-From: https://github.com/vegaluisjose/mlx-rag 
+Modified from: https://github.com/vegaluisjose/mlx-rag
+
 * Install requirements
 ```bash
 python3 -m pip install -r requirements.txt
